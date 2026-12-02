@@ -2,7 +2,7 @@
 # Lilim (Shade) Route Finder
 
 
-https://github.com/user-attachments/assets/33f369bb-bf3b-4f65-bcb9-03c15bc07c7e
+https://github.com/user-attachments/assets/f36021c3-785b-475b-9447-da38bc49cb3f
 
 
 Heat-aware walking and running routes for **General Santos City**, by hour of day.
