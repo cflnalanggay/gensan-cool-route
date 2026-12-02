@@ -1,6 +1,10 @@
 [README.md](https://github.com/user-attachments/files/35740711/README.md)
 # Lilim (Shade) Route Finder
 
+
+https://github.com/user-attachments/assets/33f369bb-bf3b-4f65-bcb9-03c15bc07c7e
+
+
 Heat-aware walking and running routes for **General Santos City**, by hour of day.
 
 Pick an origin and a destination on the map, an hour (05:00–18:00), and a traveler profile. Lilim:
