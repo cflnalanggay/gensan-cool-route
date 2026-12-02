@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35740711/README.md)
 # Lilim (Shade) Route Finder
 
 
