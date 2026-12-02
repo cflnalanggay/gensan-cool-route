@@ -31,7 +31,7 @@ The repository includes the prepared data, so you do **not** need Google Earth E
 git clone https://github.com/cflnalanggay/gensan-cool-route.git
 cd gensan-cool-route
 pip install -r requirements.txt
-jupyter notebook gensan_cool_route_v4.ipynb
+jupyter notebook gensan_cool_route.ipynb
 ```
 Then run all cells. The notebook finds `data/gensan_cache.json` on its own.
 
@@ -43,7 +43,7 @@ Keep `DATA_MODE = "cache"` in the configuration cell. Seeds are fixed (`SEED = 4
 
 ```
 gensan-cool-route/
-├── gensan_cool_route_v4.ipynb   # all code: search, thermal model, rules, planner, map, evaluation
+├── gensan_cool_route.ipynb   # all code: search, thermal model, rules, planner, map, evaluation
 ├── data/
 │   └── gensan_cache.json        # prepared street graph + temperatures + hourly climate
 ├── requirements.txt
