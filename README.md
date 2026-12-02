@@ -22,7 +22,7 @@ Pick an origin and a destination on the map, an hour (05:00–18:00), and a trav
 The repository includes the prepared data, so you do **not** need Google Earth Engine.
 
 ### Google Colab
-1. Open `gensan_cool_route_v4.ipynb` in Colab (*File → Open notebook → GitHub*, enter `cflnalanggay` and pick this repo).
+1. Open `gensan_cool_route.ipynb` in Colab (*File → Open notebook → GitHub*, enter `cflnalanggay` and pick this repo).
 2. Choose *Runtime → Run all*.
 3. When the load cell asks for the data file, upload `data/gensan_cache.json` from this repo.
 
