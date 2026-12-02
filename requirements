@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+networkx
+ipyleaflet
+ipywidgets
+jupyter
+# Only for DATA_MODE = "earthengine" (rebuilding the data):
+# osmnx>=2.0
+# earthengine-api
